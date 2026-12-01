@@ -1,6 +1,6 @@
 # Writing practice: iPad acceptance
 
-Use Alice's iPad Pro, Apple Pencil 2nd generation, and Safari or the existing home-screen app. Open Writing practice after loading the updated app. This check uses practice data only; no lesson progress reset is required.
+Use an iPad Pro, Apple Pencil (2nd generation), and Safari or the installed Home Screen app. Open Writing practice after loading the updated app. This check uses practice data only; no lesson progress reset is required.
 
 1. Create a copybook for 人. Confirm the reference, three faint copies, and three blank boxes are visible and comfortably sized in landscape.
 2. Write a light line, a firmer line, then a continuous line while increasing and reducing pressure. Ink width should respond within a stroke. Lifting the Pencil should end that stroke.
